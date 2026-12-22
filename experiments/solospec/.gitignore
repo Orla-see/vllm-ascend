@@ -1,0 +1,7 @@
+/datasets/
+/weights/
+/runtime/
+/results/
+/logs/
+*.log
+__pycache__/
